@@ -1,12 +1,15 @@
 Stick to using these standards!
 
 # Units
-* Acceleration: pixels/second^2
-* Speed: pixels/second
-* Dimensions: pixels
+For physics, SI-units are preferred, with a conversion-factor to pixels. 
+* 1m = 10px
+
+* Acceleration: m/second^2
+* Speed: m/second
+* Dimensions: meter
 * Time: seconds
 * Angles: radians.
-* Mass: gravitational acceleration in pixels per second per second. 
+* Mass: gravitational acceleration in m/s^2. 
 
 More standards to come!
 
