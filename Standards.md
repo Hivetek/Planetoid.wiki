@@ -1,9 +1,8 @@
 Stick to using these standards!
 
 # Units
-For physics, SI-units are preferred, with a conversion-factor to pixels. 
+For physics, SI-units are preferred, with a conversion-factor to pixels. Realworld physics should be used whenever possible. 
 * 1m = 10px
-
 * Acceleration: m/second^2
 * Speed: m/second
 * Dimensions: meter
